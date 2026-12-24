@@ -1,6 +1,6 @@
-# TasteLab
+# Ingreient
 
-Public marketing website and interactive product demo for TasteLab, an AI food and beverage product innovation platform.
+Public marketing website and interactive product demo for Ingreient, an AI food and beverage product innovation platform.
 
 ## Local development
 
@@ -13,11 +13,11 @@ Run `npm run typecheck` and `npm run build` before deploying.
 
 ## Deployment
 
-Vercel project `tastelabs` deploys from this repository with **Root Directory** set to `tastelabs` and **Production Branch** `master`. Every push to `master` produces a production deployment.
+Vercel project `ingreient` deploys from this repository with **Root Directory** set to `tastelabs` and **Production Branch** `master`. Every push to `master` produces a production deployment.
 
 ## Contact enquiries
 
-Enquiries go to `enquiries@tastelab.com` (Zoho Mail) via `mailto:`. `src/config/brand.ts` holds the central address, and the contact form prepares a formatted email that the visitor sends from their own email app — the website never claims an enquiry was sent.
+Enquiries go to `hello@ingreient.com` (Zoho Mail) via `mailto:`. `src/config/brand.ts` holds the central address, and the contact form prepares a formatted email that the visitor sends from their own email app — the website never claims an enquiry was sent.
 
 ## Demo integrity
 

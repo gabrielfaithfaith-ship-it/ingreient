@@ -6,7 +6,7 @@ import { contactConfig } from "@/config/brand";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How the TasteLab public website and demo handle information.",
+  description: "How the Ingreient public website and demo handle information.",
 };
 
 export default function PrivacyPage() {
@@ -25,7 +25,7 @@ export default function PrivacyPage() {
               <p className="mt-2">
                 This public website and interactive demo run in your browser. Demo edits, ingredient
                 prices and calculated values remain in local browser state while the demo page is
-                open and are not transmitted to a TasteLab server. Resetting the demo clears those
+                open and are not transmitted to a Ingreient server. Resetting the demo clears those
                 changes.
               </p>
             </div>
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
                 The contact form validates your entries and prepares a formatted email addressed to{" "}
                 {contactConfig.email}. Nothing is submitted to or stored by this website; the message
                 is sent only if you choose to send it from your own email app. Once delivered, the
-                enquiry is handled in TasteLab&apos;s Zoho Mail inbox and used to respond to your
+                enquiry is handled in Ingreient&apos;s Zoho Mail inbox and used to respond to your
                 request and discuss platform access.
               </p>
             </div>

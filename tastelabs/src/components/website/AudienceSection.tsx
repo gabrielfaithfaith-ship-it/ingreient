@@ -17,7 +17,7 @@ export function AudienceSection() {
             <SectionHeading
               eyebrow="07 / SOLUTIONS"
               title="Built for people who develop products."
-              description="From a first concept to structured innovation work, TasteLab supports different stages of product development."
+              description="From a first concept to structured innovation work, Ingreient supports different stages of product development."
             />
             <div className="relative mt-8 hidden aspect-[4/3.4] overflow-hidden rounded-[var(--radius-md)] bg-[var(--surface-secondary)] lg:block">
               <Image

@@ -118,7 +118,7 @@ export function ContactForm() {
 
   const mailtoHref = prepared
     ? `mailto:${contactConfig.email}?subject=${encodeURIComponent(
-        `TasteLab platform enquiry — ${values.fullName.trim()}`,
+        `Ingreient platform enquiry — ${values.fullName.trim()}`,
       )}&body=${encodeURIComponent(prepared)}`
     : "#";
 
@@ -145,7 +145,7 @@ export function ContactForm() {
         <TechnicalLabel tone="primary">ENQUIRY FORM</TechnicalLabel>
         <h2 className="mt-3 text-[1.5rem] tracking-[-0.015em]">Tell us what you are developing.</h2>
         <p className="mt-2 text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
-          Fields marked * are required. Your enquiry is reviewed by the TasteLab team; submitting an
+          Fields marked * are required. Your enquiry is reviewed by the Ingreient team; submitting an
           enquiry does not automatically grant platform access.
         </p>
 
@@ -243,7 +243,7 @@ export function ContactForm() {
                 name="message"
                 value={values.message}
                 onChange={(event) => update("message", event.target.value)}
-                placeholder="Describe the product you want to develop and what you hope to achieve with TasteLab."
+                placeholder="Describe the product you want to develop and what you hope to achieve with Ingreient."
                 hasError={Boolean(errors.message)}
               />
             )}

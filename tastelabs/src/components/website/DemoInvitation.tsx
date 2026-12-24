@@ -13,7 +13,7 @@ export function DemoInvitation() {
         <div>
           <TechnicalLabel tone="on-dark">05 / INTERACTIVE PUBLIC DEMO</TechnicalLabel>
           <h2 className="text-section mt-5 text-primary-foreground">
-            Explore the TasteLab experience.
+            Explore the Ingreient experience.
           </h2>
           <p className="text-lead mt-5 max-w-[50ch] text-[var(--secondary)]/85">
             Follow a product from its initial concept through formulation, ingredient exploration and

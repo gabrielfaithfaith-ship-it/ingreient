@@ -209,5 +209,5 @@ export const integrityNotes = [
   "AI-assisted suggestions are labelled as suggestions and remain editable.",
   "Calculations use visible inputs you supply — no invented supplier prices.",
   "Physical experiments and sensory results are recorded separately from predictions.",
-  "TasteLab does not certify food safety, shelf life, allergen status or regulatory compliance.",
+  "Ingreient does not certify food safety, shelf life, allergen status or regulatory compliance.",
 ];

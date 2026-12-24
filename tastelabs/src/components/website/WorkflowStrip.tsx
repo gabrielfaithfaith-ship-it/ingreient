@@ -13,7 +13,7 @@ export function WorkflowStrip() {
           <SectionHeading
             eyebrow="08 / DEVELOPMENT WORKFLOW"
             title="From an idea to a documented iteration."
-            description="TasteLab distinguishes AI-assisted structure, deterministic calculations and actual physical results throughout the workflow."
+            description="Ingreient distinguishes AI-assisted structure, deterministic calculations and actual physical results throughout the workflow."
           />
           <Link
             href="/how-it-works"

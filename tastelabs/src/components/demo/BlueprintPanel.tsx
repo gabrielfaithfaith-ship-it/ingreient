@@ -170,7 +170,7 @@ export function BlueprintPanel() {
           <p className="mt-3 text-[0.9375rem] font-medium">{blueprint.status}</p>
           <p className="mt-2 text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
             This sample product has not been physically tested, validated or approved. It exists to
-            demonstrate how TasteLab connects product information.
+            demonstrate how Ingreient connects product information.
           </p>
         </div>
       </div>

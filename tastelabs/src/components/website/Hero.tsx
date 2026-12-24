@@ -71,7 +71,7 @@ export function Hero() {
             <div className="border-l border-[var(--hairline)] pl-4">
               <p className="text-[0.8125rem] font-medium">Live platform access</p>
               <p className="mt-1 text-[0.75rem] leading-snug text-[var(--text-secondary)]">
-                Arranged directly with the TasteLab team.
+                Arranged directly with the Ingreient team.
               </p>
             </div>
           </motion.div>

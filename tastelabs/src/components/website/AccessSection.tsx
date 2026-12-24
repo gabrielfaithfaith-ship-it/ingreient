@@ -13,7 +13,7 @@ export function AccessSection() {
           <SectionHeading
             eyebrow="09 / PLANS AND SUBSCRIPTION"
             title="A development environment built around your ambitions."
-            description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the TasteLab platform."
+            description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreient platform."
           />
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <ButtonLink href="/contact" size="lg">

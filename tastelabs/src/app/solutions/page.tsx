@@ -11,7 +11,7 @@ import { audiences } from "@/content/site";
 export const metadata: Metadata = {
   title: "Solutions",
   description:
-    "How TasteLab supports independent creators, food and beverage entrepreneurs, product developers and established businesses.",
+    "How Ingreient supports independent creators, food and beverage entrepreneurs, product developers and established businesses.",
 };
 
 const audienceImages = [
@@ -27,7 +27,7 @@ export default function SolutionsPage() {
       <PageHeader
         eyebrow="SOLUTIONS / WHO IT SERVES"
         title="For people taking food ideas seriously."
-        description="Different teams enter the development process at different points. TasteLab gives each of them a structured place to work and a clear record of what has been done."
+        description="Different teams enter the development process at different points. Ingreient gives each of them a structured place to work and a clear record of what has been done."
         meta="FOUR AUDIENCES"
       />
 

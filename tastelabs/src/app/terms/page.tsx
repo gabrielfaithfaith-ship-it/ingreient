@@ -6,7 +6,7 @@ import { contactConfig } from "@/config/brand";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "Terms covering use of the TasteLab public website and interactive demo.",
+  description: "Terms covering use of the Ingreient public website and interactive demo.",
 };
 
 export default function TermsPage() {
@@ -33,7 +33,7 @@ export default function TermsPage() {
             <div>
               <TechnicalLabel tone="primary">LIVE PLATFORM ACCESS</TechnicalLabel>
               <p className="mt-2">
-                Live TasteLab access is arranged through direct discussion with the team. Submitting
+                Live Ingreient access is arranged through direct discussion with the team. Submitting
                 an enquiry does not create an account or grant access, and no public freemium or
                 self-service trial is offered.
               </p>
@@ -41,7 +41,7 @@ export default function TermsPage() {
             <div>
               <TechnicalLabel tone="primary">PROFESSIONAL RESPONSIBILITY</TechnicalLabel>
               <p className="mt-2">
-                TasteLab does not replace food scientists, physical testing, food-safety procedures
+                Ingreient does not replace food scientists, physical testing, food-safety procedures
                 or regulatory review. Any real-world product development requires appropriate
                 verification by qualified specialists.
               </p>

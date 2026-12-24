@@ -48,7 +48,7 @@ export function ProblemOpportunity() {
             <div className="mt-8 rounded-[var(--radius-sm)] border border-[var(--hairline)] bg-surface p-5">
               <p className="technical-label uppercase text-primary">The connected approach</p>
               <p className="mt-2 text-[0.9375rem] leading-relaxed text-[var(--text-secondary)]">
-                TasteLab keeps the Product Blueprint, formulation versions, ingredient context,
+                Ingreient keeps the Product Blueprint, formulation versions, ingredient context,
                 calculations and physical experiment records attached to the same project — with clear
                 boundaries between what is calculated, suggested and actually observed.
               </p>

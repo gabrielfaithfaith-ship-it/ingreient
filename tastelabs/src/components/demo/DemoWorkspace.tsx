@@ -191,7 +191,7 @@ function WorkspaceShell() {
 
           <div className="no-print mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--hairline)] pt-5">
             <p className="text-[0.8125rem] text-[var(--text-secondary)]">
-              Want to discuss TasteLab access for your own product development?
+              Want to discuss Ingreient access for your own product development?
             </p>
             <ButtonLink href="/contact" size="sm">
               {ctaLabels.contactTeam}

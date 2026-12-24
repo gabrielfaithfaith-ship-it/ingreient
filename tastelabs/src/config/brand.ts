@@ -1,6 +1,6 @@
 export const brand = {
-  name: "TasteLab",
-  wordmark: "TASTELAB",
+  name: "Ingreient",
+  wordmark: "INGREIENT",
   category: "AI FOOD & BEVERAGE INNOVATION",
   tagline: "Where food ideas become products.",
   statement:
@@ -14,7 +14,7 @@ export const brand = {
  * Enquiries are composed in the visitor's email app via mailto: — no server-side sending.
  */
 export const contactConfig = {
-  email: "enquiries@tastelab.com",
+  email: "hello@ingreient.com",
 } as const;
 
 export const ctaLabels = {
