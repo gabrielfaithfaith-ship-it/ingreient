@@ -14,7 +14,7 @@ export const brand = {
  * Enquiries are composed in the visitor's email app via mailto: — no server-side sending.
  */
 export const contactConfig = {
-  email: "hello@ingreient.com",
+  email: "enquiries@ingreients.com",
 } as const;
 
 export const ctaLabels = {
