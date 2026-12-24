@@ -25,7 +25,7 @@ export default function PrivacyPage() {
               <p className="mt-2">
                 This public website and interactive demo run in your browser. Demo edits, ingredient
                 prices and calculated values remain in local browser state while the demo page is
-                open and are not transmitted to a Ingreient server. Resetting the demo clears those
+                open and are not transmitted to an Ingreient server. Resetting the demo clears those
                 changes.
               </p>
             </div>
