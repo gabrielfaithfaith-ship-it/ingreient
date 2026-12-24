@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand palette — central specification tokens */
+  --background: #F8F6F0;
+  --foreground: #202521;
+  --surface: #FFFFFF;
+  --surface-secondary: #F2F0E9;
+  --primary: #244638;
+  --primary-foreground: #FFFFFF;
+  --secondary: #DCE5D9;
+  --accent: #EAE2D5;
+  --muted: #777D76;
+  --border: #E8E7E0;
+  --success: #47765B;
+  --warning: #B58A4A;
+  --warning-text: #8A622C;
+
+  /* Derived tokens for contrast, elevation and interaction states */
+  --text-secondary: #565E57;
+  --hairline: #DDDBD2;
+  --primary-hover: #1B352A;
+  --surface-tint: #F3F6F1;
+  --focus-ring: #244638;
+  --focus-ring-dark: #DCE5D9;
+  --outline-image: oklch(0 0 0 / 0.1);
+  --shadow-panel: 0 1px 2px oklch(0.2 0.02 150 / 0.04), 0 18px 40px -24px oklch(0.2 0.02 150 / 0.24);
+  --shadow-nav: 0 1px 0 var(--hairline), 0 8px 24px -20px oklch(0.2 0.02 150 / 0.3);
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+/* Dark tokens are prepared for a future application theme; the public website uses the light identity. */
+[data-theme="dark"] {
+  --background: #171C18;
+  --foreground: #F2F0E9;
+  --surface: #202723;
+  --surface-secondary: #28312B;
+  --primary: #A9C9A8;
+  --primary-foreground: #16221B;
+  --secondary: #2E4235;
+  --accent: #3A362D;
+  --muted: #9AA39B;
+  --border: #313A33;
+  --success: #82AF92;
+  --warning: #D4AE74;
+  --warning-text: #E5C392;
+  --text-secondary: #B8C0B8;
+  --hairline: #343E36;
+  --primary-hover: #C1DBBF;
+  --surface-tint: #253029;
+  --focus-ring: #A9C9A8;
+  --outline-image: oklch(1 0 0 / 0.1);
+  --shadow-panel: 0 1px 2px oklch(0 0 0 / 0.3), 0 18px 40px -24px oklch(0 0 0 / 0.7);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-text-secondary: var(--text-secondary);
+  --color-hairline: var(--hairline);
+  --font-sans: "General Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--secondary);
+    color: var(--foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .on-dark :focus-visible,
+  :focus-visible.on-dark {
+    outline-color: var(--focus-ring-dark);
+  }
+
+  img {
+    outline: 1px solid var(--outline-image);
+    outline-offset: -1px;
+  }
+
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: var(--foreground);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--muted);
+    opacity: 1;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 500;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer utilities {
+  .text-hero {
+    font-size: clamp(2.625rem, 5.5vw, 5.25rem);
+    line-height: 1.06;
+    letter-spacing: -0.028em;
+    font-weight: 500;
+  }
+
+  .text-section {
+    font-size: clamp(2.25rem, 3.1vw, 3.125rem);
+    line-height: 1.16;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+  }
+
+  .text-subhead {
+    font-size: clamp(1.25rem, 1.7vw, 1.625rem);
+    line-height: 1.3;
+    letter-spacing: -0.015em;
+    font-weight: 500;
+  }
+
+  .text-lead {
+    font-size: clamp(1.0625rem, 1.25vw, 1.1875rem);
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+
+  .on-dark .text-lead {
+    color: var(--secondary);
+  }
+
+  .technical-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.4;
+    letter-spacing: 0.06em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .measure {
+    max-width: 66ch;
+  }
+
+  .panel-shadow {
+    box-shadow: var(--shadow-panel);
+  }
+
+  .image-frame {
+    outline: 1px solid var(--outline-image);
+    outline-offset: -1px;
+  }
+
+  .surface-grid {
+    background-image: linear-gradient(to right, var(--hairline) 1px, transparent 1px);
+    background-size: 25% 100%;
+  }
+}
+
+@media (hover: hover) {
+  .button-press:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.button-press:not(:disabled):active {
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .button-press {
+    transition: background-color 180ms ease-out, color 180ms ease-out,
+      border-color 180ms ease-out, transform 150ms ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button-press:hover,
+  .button-press:not(:disabled):active {
+    transform: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF;
+  }
+}
