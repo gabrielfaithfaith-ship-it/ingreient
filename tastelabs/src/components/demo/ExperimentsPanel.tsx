@@ -1,6 +1,5 @@
 "use client";
 
-import { Badge } from "@/components/ui/Badge";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { formulationVersions, sampleExperiments } from "@/data/demo";
 import { useDemo } from "./DemoContext";
@@ -94,7 +93,6 @@ export function ExperimentsPanel() {
             </TechnicalLabel>
             <h3 className="mt-2 text-[1.5rem] tracking-[-0.015em]">{activeExperiment.title}</h3>
           </div>
-          <Badge variant="sample">Sample record</Badge>
         </div>
 
         <dl className="mt-6 grid gap-4 border-y border-[var(--hairline)] py-5 sm:grid-cols-2">

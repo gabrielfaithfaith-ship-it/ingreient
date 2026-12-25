@@ -14,7 +14,7 @@ import { integrityNotes, workflowSteps } from "@/content/site";
 export const metadata: Metadata = {
   title: "How It Works",
   description:
-    "Follow the Ingreient workflow from an initial idea through concept, ingredients, formulation, physical experiments, evaluation and refinement.",
+    "Follow the Ingreients workflow from an initial idea through concept, ingredients, formulation, physical experiments, evaluation and refinement.",
 };
 
 export default function HowItWorksPage() {
@@ -23,7 +23,7 @@ export default function HowItWorksPage() {
       <PageHeader
         eyebrow="PROCESS / DEVELOPMENT WORKFLOW"
         title="From an idea to a documented iteration."
-        description="Ingreient connects the activities that usually sit in separate documents, while keeping clear boundaries between assistance, arithmetic and physical evidence."
+        description="Ingreients connects the activities that usually sit in separate documents, while keeping clear boundaries between assistance, arithmetic and physical evidence."
         meta="EIGHT CONNECTED STEPS"
       />
 

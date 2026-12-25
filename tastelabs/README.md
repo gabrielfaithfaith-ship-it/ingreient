@@ -1,6 +1,6 @@
-# Ingreient
+# Ingreients
 
-Public marketing website and interactive product demo for Ingreient, an AI food and beverage product innovation platform.
+Public marketing website and interactive product demo for Ingreients, an AI food and beverage product innovation platform.
 
 ## Local development
 

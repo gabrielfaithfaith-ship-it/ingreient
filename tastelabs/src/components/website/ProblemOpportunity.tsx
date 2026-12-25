@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { siteImages } from "@/config/images";
 import { problemPoints } from "@/content/site";
 
@@ -19,10 +18,6 @@ export function ProblemOpportunity() {
                 sizes="(max-width: 1024px) 100vw, 48vw"
                 className="object-cover"
               />
-            </div>
-            <div className="mt-3 flex items-center justify-between gap-4">
-              <TechnicalLabel>FIELD NOTE / BEVERAGE SAMPLE</TechnicalLabel>
-              <TechnicalLabel>REAL DEVELOPMENT WORK</TechnicalLabel>
             </div>
           </div>
 
@@ -48,7 +43,7 @@ export function ProblemOpportunity() {
             <div className="mt-8 rounded-[var(--radius-sm)] border border-[var(--hairline)] bg-surface p-5">
               <p className="technical-label uppercase text-primary">The connected approach</p>
               <p className="mt-2 text-[0.9375rem] leading-relaxed text-[var(--text-secondary)]">
-                Ingreient keeps the Product Blueprint, formulation versions, ingredient context,
+                Ingreients keeps the Product Blueprint, formulation versions, ingredient context,
                 calculations and physical experiment records attached to the same project — with clear
                 boundaries between what is calculated, suggested and actually observed.
               </p>

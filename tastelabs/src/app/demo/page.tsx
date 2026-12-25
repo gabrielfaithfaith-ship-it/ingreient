@@ -8,7 +8,7 @@ import { DemoWorkspace } from "@/components/demo/DemoWorkspace";
 export const metadata: Metadata = {
   title: "Interactive Demo",
   description:
-    "Explore the Ingreient experience with an open sample project — no login, registration or payment required.",
+    "Explore the Ingreients experience with an open sample project — no login, registration or payment required.",
 };
 
 export default function DemoPage() {
@@ -19,7 +19,7 @@ export default function DemoPage() {
           <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
             <div className="max-w-3xl">
               <TechnicalLabel tone="primary">PUBLIC DEMO / OPEN ACCESS</TechnicalLabel>
-              <h1 className="text-section mt-5">Explore the Ingreient experience.</h1>
+              <h1 className="text-section mt-5">Explore the Ingreients experience.</h1>
               <p className="text-lead mt-5 max-w-[56ch]">
                 Follow a product from its initial concept through formulation, ingredient exploration
                 and experimentation.

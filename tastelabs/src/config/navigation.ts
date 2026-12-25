@@ -52,7 +52,7 @@ export const primaryNavigation: NavItem[] = [
     label: "Company",
     href: "/about",
     children: [
-      { label: "About Ingreient", href: "/about", description: "Purpose and approach" },
+      { label: "About Ingreients", href: "/about", description: "Purpose and approach" },
       {
         label: "Plans and Subscription",
         href: "/plans",

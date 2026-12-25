@@ -2,7 +2,6 @@
 
 import { Check, Copy, Printer } from "lucide-react";
 import { useState } from "react";
-import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { sampleExperiments, validationRequirements } from "@/data/demo";
@@ -115,7 +114,6 @@ export function ReportPanel() {
               {blueprint.code} · {blueprint.category}
             </p>
           </div>
-          <Badge variant="sample">Illustrative report</Badge>
         </div>
 
         <section className="mt-7">

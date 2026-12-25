@@ -181,10 +181,10 @@ export function ComparisonPanel() {
           <div>
             <TechnicalLabel tone="primary">LINKED SAMPLE OBSERVATIONS</TechnicalLabel>
             <p className="mt-1 text-[0.8125rem] text-[var(--text-secondary)]">
-              Kept separate from the calculated differences above. Sample ratings only.
+              Kept separate from the calculated differences above. Sample ratings only, not physical
+              results.
             </p>
           </div>
-          <Badge variant="sample">Not physical results</Badge>
         </div>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {[

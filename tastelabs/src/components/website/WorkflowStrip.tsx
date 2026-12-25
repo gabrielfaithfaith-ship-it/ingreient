@@ -11,9 +11,9 @@ export function WorkflowStrip() {
       <Container>
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeading
-            eyebrow="08 / DEVELOPMENT WORKFLOW"
+            eyebrow="06 / DEVELOPMENT WORKFLOW"
             title="From an idea to a documented iteration."
-            description="Ingreient distinguishes AI-assisted structure, deterministic calculations and actual physical results throughout the workflow."
+            description="Ingreients distinguishes AI-assisted structure, deterministic calculations and actual physical results throughout the workflow."
           />
           <Link
             href="/how-it-works"

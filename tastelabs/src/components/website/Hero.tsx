@@ -71,7 +71,7 @@ export function Hero() {
             <div className="border-l border-[var(--hairline)] pl-4">
               <p className="text-[0.8125rem] font-medium">Live platform access</p>
               <p className="mt-1 text-[0.75rem] leading-snug text-[var(--text-secondary)]">
-                Arranged directly with the Ingreient team.
+                Arranged directly with the Ingreients team.
               </p>
             </div>
           </motion.div>
@@ -97,15 +97,10 @@ export function Hero() {
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="object-cover"
               />
-              <div className="absolute left-4 top-4 rounded-[var(--radius-xs)] border border-white/25 bg-[var(--primary)]/90 px-2.5 py-1.5 backdrop-blur-sm">
-                <span className="technical-label uppercase text-primary-foreground">
-                  SPECIMEN 001 · SAMPLE PROJECT
-                </span>
-              </div>
-              <div className="absolute bottom-4 right-4 max-w-[220px] rounded-[var(--radius-sm)] bg-[var(--background)]/95 px-3 py-2 backdrop-blur-sm">
+              <div className="absolute bottom-4 right-4 rounded-[var(--radius-sm)] bg-[var(--background)]/95 px-3 py-2">
                 <p className="technical-label uppercase text-primary">Ginger &amp; Pineapple</p>
                 <p className="mt-0.5 text-[0.75rem] leading-snug text-[var(--text-secondary)]">
-                  Sample project used throughout the public demo
+                  Sample project
                 </p>
               </div>
             </div>

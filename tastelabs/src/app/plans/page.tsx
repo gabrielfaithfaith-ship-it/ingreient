@@ -11,7 +11,7 @@ import { siteImages } from "@/config/images";
 export const metadata: Metadata = {
   title: "Plans and Subscription",
   description:
-    "Ingreient uses a contact-led access model. Speak with our team about a development environment shaped around your needs.",
+    "Ingreients uses a contact-led access model. Speak with our team about a development environment shaped around your needs.",
 };
 
 export default function PlansPage() {
@@ -20,7 +20,7 @@ export default function PlansPage() {
       <PageHeader
         eyebrow="ACCESS / PLANS AND SUBSCRIPTION"
         title="A development environment built around your ambitions."
-        description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreient platform."
+        description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreients platform."
         meta="CONTACT-LED ACCESS"
       />
 
@@ -57,7 +57,7 @@ export default function PlansPage() {
                   ],
                   [
                     "Live platform access",
-                    "Arranged by email with the Ingreient team following a discussion of your needs and intended use.",
+                    "Arranged by email with the Ingreients team following a discussion of your needs and intended use.",
                   ],
                   [
                     "Business and enterprise requirements",

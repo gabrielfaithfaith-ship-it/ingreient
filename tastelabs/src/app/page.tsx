@@ -23,15 +23,18 @@ export default function HomePage() {
       <div>
         <PlatformFeatureBlock
           {...concept}
+          eyebrow="CONCEPT DEVELOPMENT"
           image={siteImages.icedTea}
         />
         <PlatformFeatureBlock
           {...formulation}
+          eyebrow="FORMULATION SYSTEM"
           image={siteImages.ingredients}
           reverse
         />
         <PlatformFeatureBlock
           {...experiment}
+          eyebrow="EXPERIMENT LAB"
           image={siteImages.samples}
         />
       </div>

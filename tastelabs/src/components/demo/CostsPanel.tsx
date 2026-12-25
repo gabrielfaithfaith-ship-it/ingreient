@@ -11,7 +11,6 @@ export function CostsPanel() {
     state,
     batchCalc,
     costCalc,
-    statusMessage,
     setPricePerKg,
     setPackagingCost,
     setAdditionalCost,
@@ -29,12 +28,6 @@ export function CostsPanel() {
 
   return (
     <div className="space-y-8">
-      {statusMessage && (
-        <div role="status" className="rounded-[var(--radius-sm)] border border-[var(--hairline)] bg-secondary/60 px-4 py-3 text-[0.875rem] text-primary">
-          {statusMessage}
-        </div>
-      )}
-
       <section className="rounded-[var(--radius-md)] border border-[var(--hairline)] bg-surface p-5 sm:p-7">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>

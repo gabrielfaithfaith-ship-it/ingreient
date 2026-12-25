@@ -1,4 +1,3 @@
-import { Badge } from "@/components/ui/Badge";
 import { ProductSurface, StatusIndicator } from "@/components/shared/ProductSurface";
 import {
   comparisonFormulationV2,
@@ -21,20 +20,11 @@ import {
 
 export function BlueprintPreview({ className = "" }: { className?: string }) {
   return (
-    <ProductSurface
-      label="Product Blueprint"
-      meta={initialBlueprint.code}
-      className={className}
-      status={<StatusIndicator label="Illustrative draft" tone="warning" />}
-    >
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <p className="technical-label uppercase text-[var(--text-secondary)]">Sample project</p>
-          <h3 className="mt-1 text-[1.375rem] font-medium tracking-[-0.015em]">
-            {initialBlueprint.name}
-          </h3>
-        </div>
-        <Badge variant="sample">Sample data</Badge>
+    <ProductSurface label="Product Blueprint" meta={initialBlueprint.code} className={className}>
+      <div>
+        <h3 className="text-[1.375rem] font-medium tracking-[-0.015em]">
+          {initialBlueprint.name}
+        </h3>
       </div>
 
       <p className="mt-3 max-w-[58ch] text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
@@ -146,7 +136,7 @@ export function FormulationPreview({ className = "" }: { className?: string }) {
         </table>
       </div>
       <p className="mt-4 text-[0.75rem] text-[var(--text-secondary)]">
-        Illustrative formulation draft. Percentages are calculated by mass; no physical validation is implied.
+        Percentages are calculated by mass from the sample formulation.
       </p>
     </ProductSurface>
   );
@@ -156,20 +146,10 @@ export function IngredientPreview({ className = "" }: { className?: string }) {
   const profile = ingredientProfiles["ginger-juice"];
 
   return (
-    <ProductSurface
-      label="Ingredient Intelligence"
-      meta="PROFILE 03 / 05"
-      className={className}
-      status={<StatusIndicator label="Descriptive context" tone="warning" />}
-    >
-      <div className="flex items-start justify-between gap-4">
-        <div>
-          <p className="technical-label uppercase text-[var(--text-secondary)]">{profile.category}</p>
-          <h3 className="mt-1 text-[1.25rem] font-medium tracking-[-0.015em]">{profile.name}</h3>
-        </div>
-        <span className="rounded-[var(--radius-xs)] border border-hairline bg-[var(--surface-secondary)] px-2 py-1 text-[0.75rem] text-[var(--text-secondary)]">
-          Sample profile
-        </span>
+    <ProductSurface label="Ingredient Intelligence" meta="PROFILE 03 / 05" className={className}>
+      <div>
+        <p className="technical-label uppercase text-[var(--text-secondary)]">{profile.category}</p>
+        <h3 className="mt-1 text-[1.25rem] font-medium tracking-[-0.015em]">{profile.name}</h3>
       </div>
       <p className="mt-3 text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
         {profile.functionalRole}.
@@ -206,12 +186,7 @@ export function CostPreview({ className = "" }: { className?: string }) {
   });
 
   return (
-    <ProductSurface
-      label="Cost & Yield / Illustrative inputs"
-      meta="10 L BATCH · 40 UNITS"
-      className={className}
-      status={<StatusIndicator label="Sample prices" tone="warning" />}
-    >
+    <ProductSurface label="Cost & Yield" meta="10 L BATCH · 40 UNITS" className={className}>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div className="rounded-[var(--radius-sm)] bg-[var(--surface-secondary)] p-3.5">
           <p className="technical-label uppercase text-[var(--text-secondary)]">Ingredient cost</p>
@@ -242,8 +217,7 @@ export function CostPreview({ className = "" }: { className?: string }) {
         ))}
       </div>
       <p className="mt-4 text-[0.75rem] leading-relaxed text-[var(--text-secondary)]">
-        Illustrative USD values entered for demonstration only — not supplier quotes, market prices or
-        actual production costs. Assumes 1 kg = 1 L for batch scaling.
+        Illustrative USD values — not supplier quotes or actual production costs. Assumes 1 kg = 1 L.
       </p>
     </ProductSurface>
   );
@@ -253,27 +227,17 @@ export function ExperimentPreview({ className = "" }: { className?: string }) {
   const experiment = sampleExperiments[0];
 
   return (
-    <ProductSurface
-      label="Experiment Lab"
-      meta={experiment.id}
-      className={className}
-      status={<StatusIndicator label="Sample record" tone="warning" />}
-    >
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <p className="technical-label uppercase text-[var(--text-secondary)]">
-            {experiment.date} · Version 01
-          </p>
-          <h3 className="mt-1 text-[1.125rem] font-medium">{experiment.title}</h3>
-        </div>
-        <Badge variant="sample">Illustrative</Badge>
-      </div>
+    <ProductSurface label="Experiment Lab" meta={experiment.id} className={className}>
+      <p className="technical-label uppercase text-[var(--text-secondary)]">
+        {experiment.date} · Version 01
+      </p>
+      <h3 className="mt-1 text-[1.125rem] font-medium">{experiment.title}</h3>
       <p className="mt-3 text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
         {experiment.notes}
       </p>
       <div className="mt-5 border-t border-[var(--hairline)] pt-4">
         <p className="technical-label uppercase text-[var(--text-secondary)]">
-          Sample sensory observations (1–5)
+          Sensory observations (1–5)
         </p>
         <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
           {experiment.observations.map((obs) => (
@@ -302,12 +266,7 @@ export function ComparisonPreview({ className = "" }: { className?: string }) {
   const comparison = compareFormulations(initialFormulation, comparisonFormulationV2);
 
   return (
-    <ProductSurface
-      label="Version Comparison"
-      meta="V01 ↔ V02"
-      className={className}
-      status={<StatusIndicator label="Calculated deltas" />}
-    >
+    <ProductSurface label="Version Comparison" meta="V01 ↔ V02" className={className}>
       <div className="overflow-x-auto">
         <table className="w-full min-w-[440px] border-collapse text-left">
           <thead>
@@ -354,7 +313,7 @@ export function ComparisonPreview({ className = "" }: { className?: string }) {
         </table>
       </div>
       <p className="mt-4 text-[0.75rem] text-[var(--text-secondary)]">
-        Differences are calculated from illustrative formulation data, not sensory results.
+        Differences are calculated by mass, not from sensory results.
       </p>
     </ProductSurface>
   );

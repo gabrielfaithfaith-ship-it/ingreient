@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/website/PageHeader";
 export const metadata: Metadata = {
   title: "Contact the Team",
   description:
-    "Enquire about accessing the Ingreient live platform, discuss product-development requirements or ask the team a question.",
+    "Enquire about accessing the Ingreients live platform, discuss product-development requirements or ask the team a question.",
 };
 
 export default function ContactPage() {

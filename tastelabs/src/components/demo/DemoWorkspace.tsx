@@ -12,7 +12,6 @@ import {
   RotateCcw,
 } from "lucide-react";
 import Link from "next/link";
-import { Badge } from "@/components/ui/Badge";
 import { ButtonLink } from "@/components/ui/Button";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { ctaLabels } from "@/config/brand";
@@ -85,10 +84,10 @@ function WorkspaceShell() {
         </div>
       </div>
 
-      <div className="mx-auto grid max-w-[1440px] lg:grid-cols-[248px_minmax(0,1fr)]">
-        <aside className="border-b border-[var(--hairline)] bg-[var(--surface-secondary)] lg:border-b-0 lg:border-r">
+      <div className="mx-auto grid max-w-[1440px] grid-cols-[minmax(0,1fr)] lg:grid-cols-[248px_minmax(0,1fr)]">
+        <aside className="min-w-0 border-b border-[var(--hairline)] bg-[var(--surface-secondary)] lg:border-b-0 lg:border-r">
           <div className="hidden p-6 lg:block">
-            <TechnicalLabel tone="primary">PROJECT / TL-DEMO-001</TechnicalLabel>
+            <TechnicalLabel tone="primary">PROJECT / {state.blueprint.code}</TechnicalLabel>
             <h2 className="mt-2 text-[1.0625rem] font-medium leading-snug">
               {state.blueprint.name}
             </h2>
@@ -147,8 +146,7 @@ function WorkspaceShell() {
           </nav>
 
           <div className="hidden border-t border-[var(--hairline)] p-6 lg:block">
-            <Badge variant="sample">Sample data</Badge>
-            <p className="mt-3 text-[0.75rem] leading-relaxed text-[var(--text-secondary)]">
+            <p className="text-[0.75rem] leading-relaxed text-[var(--text-secondary)]">
               No account, no simulated AI generation. Every value is calculated locally from the
               visible inputs.
             </p>
@@ -178,7 +176,6 @@ function WorkspaceShell() {
                 {tabs.find((tab) => tab.id === activeTab)?.label}
               </h2>
             </div>
-            <Badge variant="warning">Illustrative sample project</Badge>
           </div>
 
           {activeTab === "blueprint" && <BlueprintPanel />}
@@ -191,7 +188,7 @@ function WorkspaceShell() {
 
           <div className="no-print mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--hairline)] pt-5">
             <p className="text-[0.8125rem] text-[var(--text-secondary)]">
-              Want to discuss Ingreient access for your own product development?
+              Want to discuss Ingreients access for your own product development?
             </p>
             <ButtonLink href="/contact" size="sm">
               {ctaLabels.contactTeam}

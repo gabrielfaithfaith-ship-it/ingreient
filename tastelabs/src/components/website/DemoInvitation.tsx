@@ -11,16 +11,12 @@ export function DemoInvitation() {
     <section className="on-dark relative overflow-hidden bg-primary py-20 text-primary-foreground lg:py-28">
       <Container className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-16">
         <div>
-          <TechnicalLabel tone="on-dark">05 / INTERACTIVE PUBLIC DEMO</TechnicalLabel>
+          <TechnicalLabel tone="on-dark">04 / INTERACTIVE PUBLIC DEMO</TechnicalLabel>
           <h2 className="text-section mt-5 text-primary-foreground">
-            Explore the Ingreient experience.
+            Explore the Ingreients experience.
           </h2>
           <p className="text-lead mt-5 max-w-[50ch] text-[var(--secondary)]/85">
-            Follow a product from its initial concept through formulation, ingredient exploration and
-            experimentation.
-          </p>
-          <p className="mt-4 max-w-[52ch] text-[0.9375rem] leading-relaxed text-[var(--secondary)]/75">
-            Edit a sample Product Blueprint, change quantities and batch size, enter illustrative
+            Edit a sample Product Blueprint, change quantities and batch size, enter demonstration
             prices and watch every calculation update locally. No account is required.
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -47,7 +43,6 @@ export function DemoInvitation() {
           </div>
           <div className="mt-3 flex items-center justify-between gap-4">
             <TechnicalLabel tone="on-dark">GINGER &amp; PINEAPPLE REFRESHMENT</TechnicalLabel>
-            <TechnicalLabel tone="on-dark">ILLUSTRATIVE SAMPLE</TechnicalLabel>
           </div>
         </div>
       </Container>

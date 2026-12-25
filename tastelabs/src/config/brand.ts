@@ -1,12 +1,12 @@
 export const brand = {
-  name: "Ingreient",
-  wordmark: "INGREIENT",
+  name: "Ingreients",
+  wordmark: "INGREIENTS",
   category: "AI FOOD & BEVERAGE INNOVATION",
   tagline: "Where food ideas become products.",
   statement:
-    "An intelligent environment for developing food and beverage products — from the first concept to formulation, experimentation and refinement.",
+    "An AI-assisted environment for developing food and beverage products — from structured concepts and ingredient intelligence to formulation support, experimentation and refinement.",
   description:
-    "An intelligent platform for conceptualising, formulating, experimenting with and refining food and beverage products.",
+    "An AI-assisted platform for structuring concepts, exploring ingredients, developing formulations and documenting real experimentation.",
 } as const;
 
 /**

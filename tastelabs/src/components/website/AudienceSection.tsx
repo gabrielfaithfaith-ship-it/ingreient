@@ -15,9 +15,9 @@ export function AudienceSection() {
         <div className="grid gap-12 lg:grid-cols-[minmax(0,0.38fr)_minmax(0,0.62fr)] lg:gap-16">
           <div>
             <SectionHeading
-              eyebrow="07 / SOLUTIONS"
+              eyebrow="05 / SOLUTIONS"
               title="Built for people who develop products."
-              description="From a first concept to structured innovation work, Ingreient supports different stages of product development."
+              description="From a first concept to structured innovation work, Ingreients supports different stages of product development."
             />
             <div className="relative mt-8 hidden aspect-[4/3.4] overflow-hidden rounded-[var(--radius-md)] bg-[var(--surface-secondary)] lg:block">
               <Image

@@ -17,7 +17,7 @@ export function CapabilitiesBento() {
       <Container>
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <SectionHeading
-            eyebrow="04 / CORE CAPABILITIES"
+            eyebrow="03 / CORE CAPABILITIES"
             title="Tools that inform the next decision."
             description="Each capability answers a concrete development question, using visible inputs and clearly stated limitations."
           />
@@ -33,7 +33,7 @@ export function CapabilitiesBento() {
         <div className="mt-12 grid gap-5 lg:grid-cols-12">
           <article className="flex flex-col justify-between rounded-[var(--radius-md)] border border-[var(--hairline)] bg-surface p-6 lg:col-span-7">
             <div>
-              <TechnicalLabel tone="primary">04 / COST &amp; YIELD INTELLIGENCE</TechnicalLabel>
+              <TechnicalLabel tone="primary">COST &amp; YIELD INTELLIGENCE</TechnicalLabel>
               <h3 className="mt-3 text-[1.5rem] tracking-[-0.015em]">
                 Cost calculations built from your inputs.
               </h3>
@@ -49,7 +49,7 @@ export function CapabilitiesBento() {
 
           <article className="flex flex-col justify-between overflow-hidden rounded-[var(--radius-md)] border border-[var(--hairline)] bg-surface lg:col-span-5">
             <div className="p-6">
-              <TechnicalLabel tone="primary">03 / INGREDIENT INTELLIGENCE</TechnicalLabel>
+              <TechnicalLabel tone="primary">INGREDIENT INTELLIGENCE</TechnicalLabel>
               <h3 className="mt-3 text-[1.5rem] tracking-[-0.015em]">
                 Know what each ingredient is doing.
               </h3>
@@ -73,7 +73,7 @@ export function CapabilitiesBento() {
           </article>
 
           <article className="rounded-[var(--radius-md)] border border-[var(--hairline)] bg-[var(--surface-secondary)] p-6 lg:col-span-5">
-            <TechnicalLabel tone="primary">05 / EXPERIMENT LAB</TechnicalLabel>
+            <TechnicalLabel tone="primary">EXPERIMENT LAB</TechnicalLabel>
             <h3 className="mt-3 text-[1.5rem] tracking-[-0.015em]">
               Physical testing, documented properly.
             </h3>
@@ -94,7 +94,7 @@ export function CapabilitiesBento() {
 
           <article className="flex flex-col justify-between rounded-[var(--radius-md)] border border-[var(--hairline)] bg-surface p-6 lg:col-span-7">
             <div>
-              <TechnicalLabel tone="primary">06 / PRODUCT EVALUATION</TechnicalLabel>
+              <TechnicalLabel tone="primary">PRODUCT EVALUATION</TechnicalLabel>
               <h3 className="mt-3 text-[1.5rem] tracking-[-0.015em]">
                 Compare iterations without losing the story.
               </h3>

@@ -166,7 +166,7 @@ export const audiences = [
     description: "Explore product ideas and develop structured product concepts.",
     detail:
       "Move from a loose idea to a written Product Blueprint, a documented draft formulation and cost estimates built from your own numbers.",
-    relevantModules: ["Concept Studio", "Formulation Studio", "Cost & Yield"],
+    relevantModules: ["Concept Studio", "Formulation Studio", "Cost & Yield Intelligence"],
   },
   {
     id: "entrepreneurs",
@@ -175,7 +175,7 @@ export const audiences = [
     description: "Organise product development, formulations and experimentation.",
     detail:
       "Keep concepts, ingredient decisions, formulation iterations and bench notes connected as you prepare a product for real-world testing.",
-    relevantModules: ["Product Blueprint", "Version Comparison", "Development Reports"],
+    relevantModules: ["Product Blueprint", "Version Comparison", "Development Report"],
   },
   {
     id: "product-developers",
@@ -193,7 +193,7 @@ export const audiences = [
     description: "Coordinate product innovation and structured development workflows.",
     detail:
       "Maintain coherent project documentation across concepts, formulations and evaluations, with access arrangements discussed directly with our team.",
-    relevantModules: ["Product Evaluation", "Development Reports", "Contact-led access"],
+    relevantModules: ["Product Evaluation", "Development Report", "Contact-led access"],
   },
 ];
 
@@ -209,5 +209,5 @@ export const integrityNotes = [
   "AI-assisted suggestions are labelled as suggestions and remain editable.",
   "Calculations use visible inputs you supply — no invented supplier prices.",
   "Physical experiments and sensory results are recorded separately from predictions.",
-  "Ingreient does not certify food safety, shelf life, allergen status or regulatory compliance.",
+  "Ingreients does not certify food safety, shelf life, allergen status or regulatory compliance.",
 ];

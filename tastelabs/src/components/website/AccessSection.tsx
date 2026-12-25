@@ -11,9 +11,9 @@ export function AccessSection() {
       <Container className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-end lg:gap-16">
         <div>
           <SectionHeading
-            eyebrow="09 / PLANS AND SUBSCRIPTION"
+            eyebrow="07 / PLANS AND SUBSCRIPTION"
             title="A development environment built around your ambitions."
-            description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreient platform."
+            description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreients platform."
           />
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <ButtonLink href="/contact" size="lg">

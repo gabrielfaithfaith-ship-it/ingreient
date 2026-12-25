@@ -11,7 +11,7 @@ import { capabilities } from "@/content/site";
 export const metadata: Metadata = {
   title: "Platform",
   description:
-    "Explore the Ingreient development environment: Concept Studio, Formulation Studio, Ingredient Intelligence, Cost & Yield, Experiment Lab and Product Evaluation.",
+    "Explore the Ingreients development environment: Concept Studio, Formulation Studio, Ingredient Intelligence, Cost & Yield, Experiment Lab and Product Evaluation.",
 };
 
 const images = [
@@ -64,7 +64,7 @@ export default function PlatformPage() {
             Suggestions, calculations and physical results are never presented as the same thing.
           </h2>
           <p className="mt-4 text-[0.9375rem] leading-relaxed text-[var(--text-secondary)]">
-            Ingreient distinguishes AI-assisted concept structure, deterministic arithmetic based on
+            Ingreients distinguishes AI-assisted concept structure, deterministic arithmetic based on
             your inputs and observations recorded from real physical experiments. Ingredient context
             carries data-confidence notes, and cost estimates show exactly which values were supplied.
           </p>

@@ -78,7 +78,7 @@ export const characteristicOptions = {
 
 export const initialBlueprint: BlueprintState = {
   name: "Ginger & Pineapple Refreshment",
-  code: "TL-DEMO-001",
+  code: "ING-DEMO-001",
   category: "Non-alcoholic beverage / Refreshment",
   description:
     "An illustrative beverage concept pairing fresh ginger warmth with pineapple acidity. Sample project data only — not a tested or approved product.",

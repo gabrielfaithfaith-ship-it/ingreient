@@ -19,7 +19,6 @@ export function BlueprintPanel() {
             <h3 className="mt-2 text-[1.625rem] tracking-[-0.02em]">{blueprint.name}</h3>
             <p className="mt-1 text-[0.875rem] text-[var(--text-secondary)]">{blueprint.category}</p>
           </div>
-          <Badge variant="sample">Illustrative sample</Badge>
         </div>
 
         <div className="mt-6 grid gap-5 border-t border-[var(--hairline)] pt-6 sm:grid-cols-2">
@@ -170,7 +169,7 @@ export function BlueprintPanel() {
           <p className="mt-3 text-[0.9375rem] font-medium">{blueprint.status}</p>
           <p className="mt-2 text-[0.875rem] leading-relaxed text-[var(--text-secondary)]">
             This sample product has not been physically tested, validated or approved. It exists to
-            demonstrate how Ingreient connects product information.
+            demonstrate how Ingreients connects product information.
           </p>
         </div>
       </div>

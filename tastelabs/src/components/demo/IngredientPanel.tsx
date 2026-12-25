@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { Badge } from "@/components/ui/Badge";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { ingredientProfiles } from "@/data/demo";
 import { formatNumber } from "@/lib/calculations";
@@ -63,10 +62,9 @@ export function IngredientPanel() {
       >
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <TechnicalLabel tone="primary">{profile.category.toUpperCase()} · SAMPLE PROFILE</TechnicalLabel>
+            <TechnicalLabel tone="primary">{profile.category.toUpperCase()}</TechnicalLabel>
             <h3 className="mt-2 text-[1.5rem] tracking-[-0.015em]">{profile.name}</h3>
           </div>
-          <Badge variant="sample">Descriptive context</Badge>
         </div>
 
         {line && (

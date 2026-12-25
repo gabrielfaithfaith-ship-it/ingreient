@@ -5,8 +5,10 @@ import { useState } from "react";
 import {
   BlueprintPreview,
   ComparisonPreview,
+  CostPreview,
   ExperimentPreview,
   FormulationPreview,
+  IngredientPreview,
 } from "@/components/shared/ProductPreviews";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -16,8 +18,8 @@ import { journeyStages, type PreviewKind } from "@/content/site";
 const previewMap: Record<PreviewKind, (props: { className?: string }) => React.JSX.Element> = {
   blueprint: BlueprintPreview,
   formulation: FormulationPreview,
-  ingredient: BlueprintPreview,
-  cost: FormulationPreview,
+  ingredient: IngredientPreview,
+  cost: CostPreview,
   experiment: ExperimentPreview,
   comparison: ComparisonPreview,
 };

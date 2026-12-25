@@ -12,7 +12,7 @@ import { integrityNotes } from "@/content/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Ingreient's purpose and approach to connecting product ideas, formulations, ingredient knowledge and real experimentation.",
+    "Ingreients' purpose and approach to connecting product ideas, formulations, ingredient knowledge and real experimentation.",
 };
 
 const principles = [
@@ -49,7 +49,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="COMPANY / ABOUT"
         title="Making structured product development more accessible."
-        description="Ingreient is an AI-powered food and beverage product innovation environment built to reduce the complexity and fragmentation of developing new products."
+        description="Ingreients is an AI-assisted food and beverage product innovation environment built to reduce the complexity and fragmentation of developing new products."
         meta={brand.category}
       />
 
@@ -73,7 +73,7 @@ export default function AboutPage() {
             <p className="mt-4 text-[0.9375rem] leading-relaxed text-[var(--text-secondary)] measure">
               Developing a food or beverage product involves concept work, ingredient research,
               formulation arithmetic, physical experiments and careful documentation. These activities
-              are often spread across disconnected files. Ingreient brings them into a single
+              are often spread across disconnected files. Ingreients brings them into a single
               structured environment while making clear where human judgement and physical validation
               are still required.
             </p>
@@ -86,7 +86,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="PRODUCT PRINCIPLES"
             title="How we think about the platform."
-            description="These principles guide what Ingreient includes, what it labels and what it refuses to claim."
+            description="These principles guide what Ingreients includes, what it labels and what it refuses to claim."
           />
           <div className="mt-12 grid gap-px overflow-hidden rounded-[var(--radius-md)] border border-[var(--hairline)] bg-[var(--hairline)] md:grid-cols-2 lg:grid-cols-3">
             {principles.map((principle) => (
@@ -106,7 +106,7 @@ export default function AboutPage() {
         <Container className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <div>
             <TechnicalLabel tone="primary">TRANSPARENCY</TechnicalLabel>
-            <h2 className="text-section mt-4">What Ingreient does not claim.</h2>
+            <h2 className="text-section mt-4">What Ingreients does not claim.</h2>
           </div>
           <ul className="divide-y divide-[var(--hairline)] border-y border-[var(--hairline)]">
             {integrityNotes.map((note) => (
