@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
 import { ClosingCTA } from "@/components/website/ClosingCTA";
 import { PageHeader } from "@/components/website/PageHeader";
+import { contactConfig } from "@/config/brand";
 import { siteImages } from "@/config/images";
 
 export const metadata: Metadata = {
@@ -35,12 +36,12 @@ export default function PlansPage() {
                 directly and agree on suitable access with you.
               </p>
               <p className="mt-4 text-[0.9375rem] leading-relaxed text-[var(--text-secondary)] measure">
-                Contacting the team does not automatically grant access. We review enquiries and
+                Contacting the team does not automatically grant access. We review emails and
                 coordinate appropriate onboarding.
               </p>
 
               <div className="mt-9 flex flex-wrap items-center gap-3">
-                <ButtonLink href="/contact" size="lg">
+                <ButtonLink href={contactConfig.mailto} size="lg">
                   Contact the Team
                   <ArrowRight aria-hidden="true" size={17} strokeWidth={1.8} />
                 </ButtonLink>
@@ -85,7 +86,7 @@ export default function PlansPage() {
                 />
               </div>
               <div className="mt-4 rounded-[var(--radius-sm)] border border-[var(--hairline)] bg-surface p-5">
-                <TechnicalLabel tone="primary">WHAT TO INCLUDE IN YOUR ENQUIRY</TechnicalLabel>
+                <TechnicalLabel tone="primary">WHAT TO INCLUDE IN YOUR EMAIL</TechnicalLabel>
                 <ul className="mt-3 flex flex-col gap-2 text-[0.875rem] text-[var(--text-secondary)]">
                   <li>Whether you are an individual, entrepreneur or organisation</li>
                   <li>The kind of food or beverage product you want to develop</li>

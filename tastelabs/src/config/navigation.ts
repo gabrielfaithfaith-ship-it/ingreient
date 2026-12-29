@@ -1,3 +1,5 @@
+import { contactConfig } from "@/config/brand";
+
 export type NavLink = {
   label: string;
   href: string;
@@ -58,7 +60,11 @@ export const primaryNavigation: NavItem[] = [
         href: "/plans",
         description: "Contact-led platform access",
       },
-      { label: "Contact the Team", href: "/contact", description: "Enquire about access" },
+      {
+        label: "Contact the Team",
+        href: contactConfig.mailto,
+        description: `Email ${contactConfig.email}`,
+      },
     ],
   },
 ];
@@ -85,14 +91,14 @@ export const footerColumns: { heading: string; links: NavLink[] }[] = [
     heading: "Company",
     links: [
       { label: "About", href: "/about" },
-      { label: "Contact", href: "/contact" },
+      { label: "Contact", href: contactConfig.mailto },
     ],
   },
   {
     heading: "Access",
     links: [
       { label: "Plans and Subscription", href: "/plans" },
-      { label: "Contact the Team", href: "/contact" },
+      { label: "Contact the Team", href: contactConfig.mailto },
     ],
   },
   {

@@ -10,11 +10,12 @@ export const brand = {
 } as const;
 
 /**
- * Central contact destination for the Zoho Mail inbox.
- * Enquiries are composed in the visitor's email app via mailto: — no server-side sending.
+ * Central contact destination.
+ * Every contact link opens the visitor's email app via a plain mailto: — no form or server-side sending.
  */
 export const contactConfig = {
-  email: "enquiries@ingreients.com",
+  email: "hello@ingreients.com",
+  mailto: "mailto:hello@ingreients.com",
 } as const;
 
 export const ctaLabels = {

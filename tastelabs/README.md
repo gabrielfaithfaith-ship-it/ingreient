@@ -17,7 +17,7 @@ Vercel project `ingreient` deploys from this repository with **Root Directory** 
 
 ## Contact enquiries
 
-Enquiries go to `enquiries@ingreients.com` (Zoho Mail) via `mailto:`. `src/config/brand.ts` holds the central address, and the contact form prepares a formatted email that the visitor sends from their own email app — the website never claims an enquiry was sent.
+Contact links open a plain `mailto:hello@ingreients.com` in the visitor's own email app. `src/config/brand.ts` holds the central address (`contactConfig.email` and `contactConfig.mailto`). There is no contact form or server-side sending; the website never claims an email was sent.
 
 ## Demo integrity
 

@@ -32,11 +32,11 @@ export default function PrivacyPage() {
             <div>
               <TechnicalLabel tone="primary">CONTACT ENQUIRIES</TechnicalLabel>
               <p className="mt-2">
-                The contact form validates your entries and prepares a formatted email addressed to{" "}
-                {contactConfig.email}. Nothing is submitted to or stored by this website; the message
-                is sent only if you choose to send it from your own email app. Once delivered, the
-                enquiry is handled in Ingreients&apos; Zoho Mail inbox and used to respond to your
-                request and discuss platform access.
+                Contact links on this website open your own email app addressed to{" "}
+                {contactConfig.email}. There is no website contact form and nothing is submitted to or
+                stored by this website; a message is sent only if you choose to send it from your email
+                app. Once delivered, the message is handled in Ingreients&apos; email inbox and used to
+                respond to your request and discuss platform access.
               </p>
             </div>
             <div>

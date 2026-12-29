@@ -2,7 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
-import { ctaLabels } from "@/config/brand";
+import { contactConfig, ctaLabels } from "@/config/brand";
 
 export function ClosingCTA() {
   return (
@@ -20,7 +20,7 @@ export function ClosingCTA() {
             {ctaLabels.exploreDemo}
             <ArrowRight aria-hidden="true" size={17} strokeWidth={1.8} />
           </ButtonLink>
-          <ButtonLink href="/contact" variant="outline" size="lg">
+          <ButtonLink href={contactConfig.mailto} variant="outline" size="lg">
             {ctaLabels.contactTeam}
           </ButtonLink>
         </div>

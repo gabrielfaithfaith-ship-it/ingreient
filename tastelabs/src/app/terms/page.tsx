@@ -33,8 +33,8 @@ export default function TermsPage() {
             <div>
               <TechnicalLabel tone="primary">LIVE PLATFORM ACCESS</TechnicalLabel>
               <p className="mt-2">
-                Live Ingreients access is arranged through direct discussion with the team. Submitting
-                an enquiry does not create an account or grant access, and no public freemium or
+                Live Ingreients access is arranged through direct discussion with the team. Emailing
+                the team does not create an account or grant access, and no public freemium or
                 self-service trial is offered.
               </p>
             </div>

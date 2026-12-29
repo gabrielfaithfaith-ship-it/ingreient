@@ -68,6 +68,16 @@ export function ButtonLink({
   children,
   ...props
 }: ButtonLinkProps) {
+  if (href.startsWith("mailto:")) {
+    const { prefetch: _prefetch, ...anchorProps } = props;
+    void _prefetch;
+    return (
+      <a href={href} className={`${buttonClasses(variant, size)} ${className}`} {...anchorProps}>
+        {children}
+      </a>
+    );
+  }
+
   return (
     <Link href={href} className={`${buttonClasses(variant, size)} ${className}`} {...props}>
       {children}

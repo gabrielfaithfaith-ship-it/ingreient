@@ -36,12 +36,21 @@ export function Footer() {
               <ul className="flex flex-col gap-2.5">
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    <Link
-                      href={link.href}
-                      className="text-[0.875rem] text-[var(--text-secondary)] transition-colors duration-150 hover:text-primary"
-                    >
-                      {link.label}
-                    </Link>
+                    {link.href.startsWith("mailto:") ? (
+                      <a
+                        href={link.href}
+                        className="text-[0.875rem] text-[var(--text-secondary)] transition-colors duration-150 hover:text-primary"
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <Link
+                        href={link.href}
+                        className="text-[0.875rem] text-[var(--text-secondary)] transition-colors duration-150 hover:text-primary"
+                      >
+                        {link.label}
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>

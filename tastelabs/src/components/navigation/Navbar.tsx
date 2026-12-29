@@ -6,7 +6,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { buttonClasses } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { brand, ctaLabels } from "@/config/brand";
+import { brand, contactConfig, ctaLabels } from "@/config/brand";
 import { primaryNavigation, type NavItem } from "@/config/navigation";
 
 function BrandMark({ onDark = false }: { onDark?: boolean }) {
@@ -201,23 +201,42 @@ export function Navbar() {
                       }
                     }}
                   >
-                    {item.children.map((child) => (
-                      <Link
-                        key={child.label}
-                        href={child.href}
-                        onClick={() => setOpenDropdown(null)}
-                        className="block rounded-[var(--radius-sm)] px-3 py-2.5 transition-colors duration-150 hover:bg-surface-secondary"
-                      >
-                        <span className="block text-[0.9375rem] font-medium text-foreground">
-                          {child.label}
-                        </span>
-                        {child.description && (
-                          <span className="mt-0.5 block text-[0.8125rem] leading-snug text-[var(--text-secondary)]">
-                            {child.description}
+                    {item.children.map((child) => {
+                      const childContent = (
+                        <>
+                          <span className="block text-[0.9375rem] font-medium text-foreground">
+                            {child.label}
                           </span>
-                        )}
-                      </Link>
-                    ))}
+                          {child.description && (
+                            <span className="mt-0.5 block text-[0.8125rem] leading-snug text-[var(--text-secondary)]">
+                              {child.description}
+                            </span>
+                          )}
+                        </>
+                      );
+                      const childClassName =
+                        "block rounded-[var(--radius-sm)] px-3 py-2.5 transition-colors duration-150 hover:bg-surface-secondary";
+
+                      return child.href.startsWith("mailto:") ? (
+                        <a
+                          key={child.label}
+                          href={child.href}
+                          onClick={() => setOpenDropdown(null)}
+                          className={childClassName}
+                        >
+                          {childContent}
+                        </a>
+                      ) : (
+                        <Link
+                          key={child.label}
+                          href={child.href}
+                          onClick={() => setOpenDropdown(null)}
+                          className={childClassName}
+                        >
+                          {childContent}
+                        </Link>
+                      );
+                    })}
                   </div>
                 )}
               </div>
@@ -226,9 +245,9 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <Link href="/contact" className={buttonClasses("primary", "sm")}>
+          <a href={contactConfig.mailto} className={buttonClasses("primary", "sm")}>
             {ctaLabels.contactTeam}
-          </Link>
+          </a>
         </div>
 
         <button
@@ -286,16 +305,27 @@ export function Navbar() {
                         {item.label}
                       </Link>
                       <div className="mt-3 flex flex-col gap-2 border-l border-[var(--hairline)] pl-4">
-                        {item.children.map((child) => (
-                          <Link
-                            key={child.label}
-                            href={child.href}
-                            onClick={() => setMobileOpen(false)}
-                            className="py-1 text-[0.9375rem] text-[var(--text-secondary)]"
-                          >
-                            {child.label}
-                          </Link>
-                        ))}
+                        {item.children.map((child) =>
+                          child.href.startsWith("mailto:") ? (
+                            <a
+                              key={child.label}
+                              href={child.href}
+                              onClick={() => setMobileOpen(false)}
+                              className="py-1 text-[0.9375rem] text-[var(--text-secondary)]"
+                            >
+                              {child.label}
+                            </a>
+                          ) : (
+                            <Link
+                              key={child.label}
+                              href={child.href}
+                              onClick={() => setMobileOpen(false)}
+                              className="py-1 text-[0.9375rem] text-[var(--text-secondary)]"
+                            >
+                              {child.label}
+                            </Link>
+                          ),
+                        )}
                       </div>
                     </>
                   ) : (
@@ -322,13 +352,13 @@ export function Navbar() {
               >
                 {ctaLabels.exploreDemo}
               </Link>
-              <Link
-                href="/contact"
+              <a
+                href={contactConfig.mailto}
                 onClick={() => setMobileOpen(false)}
                 className={buttonClasses("primary", "lg")}
               >
                 {ctaLabels.contactTeam}
-              </Link>
+              </a>
             </div>
             {isDemoRoute && (
               <p className="technical-label text-[var(--text-secondary)]">

@@ -14,7 +14,7 @@ import {
 import Link from "next/link";
 import { ButtonLink } from "@/components/ui/Button";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
-import { ctaLabels } from "@/config/brand";
+import { contactConfig, ctaLabels } from "@/config/brand";
 import { formatCurrency, formatNumber } from "@/lib/calculations";
 import { BlueprintPanel } from "./BlueprintPanel";
 import { ComparisonPanel } from "./ComparisonPanel";
@@ -150,7 +150,7 @@ function WorkspaceShell() {
               No account, no simulated AI generation. Every value is calculated locally from the
               visible inputs.
             </p>
-            <ButtonLink href="/contact" variant="outline" size="sm" className="mt-4 w-full">
+            <ButtonLink href={contactConfig.mailto} variant="outline" size="sm" className="mt-4 w-full">
               {ctaLabels.contactTeam}
               <ArrowRight aria-hidden="true" size={14} strokeWidth={1.8} />
             </ButtonLink>
@@ -190,7 +190,7 @@ function WorkspaceShell() {
             <p className="text-[0.8125rem] text-[var(--text-secondary)]">
               Want to discuss Ingreients access for your own product development?
             </p>
-            <ButtonLink href="/contact" size="sm">
+            <ButtonLink href={contactConfig.mailto} size="sm">
               {ctaLabels.contactTeam}
               <ArrowRight aria-hidden="true" size={14} strokeWidth={1.8} />
             </ButtonLink>

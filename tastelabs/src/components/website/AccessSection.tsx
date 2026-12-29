@@ -3,7 +3,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { TechnicalLabel } from "@/components/ui/TechnicalLabel";
-import { ctaLabels } from "@/config/brand";
+import { contactConfig, ctaLabels } from "@/config/brand";
 
 export function AccessSection() {
   return (
@@ -16,7 +16,7 @@ export function AccessSection() {
             description="Whether you're exploring your first product concept or managing product innovation across a business, speak with our team about accessing the Ingreients platform."
           />
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <ButtonLink href="/contact" size="lg">
+            <ButtonLink href={contactConfig.mailto} size="lg">
               {ctaLabels.contactTeam}
               <ArrowRight aria-hidden="true" size={17} strokeWidth={1.8} />
             </ButtonLink>
